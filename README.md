@@ -10,7 +10,7 @@
 
 ### 🧑‍💻 Sobre mim
 
-Desenvolvedor focado em unificar sistemas e automação no dia a dia da operação. Trabalho com APIs, integrações e interfaces internas — do backend ao painel que o time usa.
+Crio sistemas e automações para médias e grandes empresas, além de soluções de cibersegurança — do backend às interfaces que o time usa no dia a dia.
 
 Sou estudante de **Engenharia de Software (5/8)** pela **UDF**, em Brasília/DF.
 
