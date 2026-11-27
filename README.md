@@ -12,7 +12,7 @@
 
 Desenvolvedor focado em unificar sistemas e automação no dia a dia da operação. Trabalho com APIs, integrações e interfaces internas — do backend ao painel que o time usa.
 
-Atualmente construo o **Unifica**, hub que conecta Face ID, PipeRun, Assertiva e PABX num só fluxo.
+Sou estudante de **Engenharia de Software (5/8)** pela **UDF**, em Brasília/DF.
 
 ---
 
