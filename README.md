@@ -44,7 +44,7 @@ Atualmente construo o **Unifica**, hub que conecta Face ID, PipeRun, Assertiva e
 ### 🛠️ Linguagens e ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,typescript,react,vite,sqlite,postgres,git,github,docker,tailwind,html,css,vscode" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,java,spring,typescript,react,angular,vite,sqlite,postgres,bootstrap,tailwind,css,git,github" alt="Tech stack" />
 </p>
 
 <p align="center">
