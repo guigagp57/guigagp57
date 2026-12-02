@@ -12,7 +12,7 @@
 
 Crio sistemas e automações para médias e grandes empresas, além de soluções de cibersegurança — do backend às interfaces que o time usa no dia a dia.
 
-Sou estudante de **Engenharia de Software (5/8)** pela **UDF**, em Brasília/DF.
+Sou estudante de **Engenharia de Software (6/8)** pela **UDF**, em Brasília/DF.
 
 ---
 
