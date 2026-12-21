@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magnólia Semijoias · Catálogo</title>
+  <meta name="description" content="Catálogo da Magnólia Semijoias: brincos, colares, conjuntos e braceletes. Retirada em Águas Claras." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#pecas">Ir para as peças</a>
+  <header class="site-header">
+    <a class="brand" href="#topo">
+      <strong>Magnólia</strong>
+      <span>Semijoias</span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#pecas">Peças</a>
+      <a href="#pedir">Como pedir</a>
+      <a href="#entrega">Entrega e pagamento</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-line" href="catalogo-magnolia.pdf" download>PDF</a>
+      <button class="btn btn-gold bag-btn" id="open-bag" type="button">
+        Pedido <span class="bag-count" id="bag-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Catálogo</p>
+        <h1>Magnólia<br /><em>Semijoias</em></h1>
+        <p class="lead">Brincos, colares, conjuntos e braceletes com preço à vista. Escolha as peças, monte o pedido e envie pelo Instagram.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#pecas">Ver as peças</a>
+          <a class="btn btn-line" href="https://www.instagram.com/magnoliasemijooias/" target="_blank" rel="noopener">@magnoliasemijooias</a>
+        </div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <img src="images/capa-modelo.jpg" alt="" />
+        <img src="images/capa-estojo.jpg" alt="" />
+        <img src="images/capa-orelha.jpg" alt="" />
+      </div>
+    </section>
+
+    <section class="notes" aria-label="Informações rápidas">
+      <div class="note"><strong>16 peças</strong><span>Brincos, colares, conjuntos e bracelete.</span></div>
+      <div class="note"><strong>Retirada em Águas Claras</strong><span>Envio por Uber, com frete por conta do cliente.</span></div>
+      <div class="note"><strong>Pix, débito ou crédito</strong><span>Cartão somente via link de pagamento.</span></div>
+    </section>
+
+    <section class="catalog" id="pecas">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Coleção</p>
+          <h2>Escolha a peça</h2>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="skip" for="search">Buscar peça</label>
+        <input class="search" id="search" type="search" placeholder="Buscar por nome, código ou pedra" />
+        <div class="filters" id="filters" role="group" aria-label="Categorias"></div>
+      </div>
+      <p class="count" id="count"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="info" id="pedir">
+      <p class="eyebrow">Pedido</p>
+      <h2>Como pedir</h2>
+      <div class="steps">
+        <article>
+          <h3>1. Escolha</h3>
+          <p>Abra a peça, confira as fotos e, quando houver, escolha a versão.</p>
+        </article>
+        <article>
+          <h3>2. Monte o pedido</h3>
+          <p>Toque em adicionar. O pedido fica salvo neste aparelho até você enviar.</p>
+        </article>
+        <article>
+          <h3>3. Envie no Instagram</h3>
+          <p>Copie a mensagem pronta e mande para @magnoliasemijooias.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="info" id="entrega">
+      <p class="eyebrow">Magnólia Semijoias</p>
+      <h2>Entrega e pagamento</h2>
+      <div class="pay-grid">
+        <article>
+          <h3>Retirada</h3>
+          <p>Retirada em Águas Claras. O combinado do local sai na conversa do pedido.</p>
+        </article>
+        <article>
+          <h3>Uber</h3>
+          <p>Envio por Uber. O frete fica por conta do cliente.</p>
+        </article>
+        <article>
+          <h3>Pagamento</h3>
+          <p>Pix, débito ou crédito. Cartões de crédito e débito somente via link de pagamento.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">Acompanhe</p>
+      <h2>Brilho que floresce em você</h2>
+      <p>Novidades e peças disponíveis em tempo real no Instagram.</p>
+      <a class="btn btn-gold" href="https://www.instagram.com/magnoliasemijooias/" target="_blank" rel="noopener">Seguir @magnoliasemijooias</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Magnólia Semijoias · Catálogo com os preços desta coleção · Confirme a disponibilidade no Instagram
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="sheet product-sheet" id="product-sheet" aria-hidden="true" role="dialog" aria-labelledby="product-title">
+    <div class="sheet-bar">
+      <span id="product-code"></span>
+      <button class="icon-btn" type="button" id="close-product" aria-label="Fechar peça">×</button>
+    </div>
+    <div class="sheet-body" id="product-body"></div>
+  </aside>
+
+  <aside class="sheet bag-sheet" id="bag-sheet" aria-hidden="true" role="dialog" aria-labelledby="bag-title">
+    <div class="sheet-bar">
+      <h2 id="bag-title" style="font-family: 'Cormorant Garamond', serif; font-size: 28px; margin: 0;">Seu pedido</h2>
+      <button class="icon-btn" type="button" id="close-bag" aria-label="Fechar pedido">×</button>
+    </div>
+    <div class="sheet-body" id="bag-body"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
